@@ -1,0 +1,17 @@
+.footer { background: var(--bg); border-top: 1px solid var(--border); padding: 2rem 5%; }
+.inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+.logo { display: flex; align-items: center; gap: 0.5rem; font-weight: 900; color: var(--blue-text); font-size: 1.05rem; }
+.z { width: 28px; height: 28px; background: var(--blue); color: #fff; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 0.82rem; font-weight: 900; }
+.inner p { font-size: 0.8rem; color: #94a3b8; }
+.links { display: flex; gap: 1.5rem; }
+.links a { font-size: 0.82rem; color: var(--text-muted); transition: color 0.2s; font-weight: 600; }
+.links a:hover { color: var(--blue); }
+
+/* WhatsApp floating */
+.wa {
+  position: fixed; bottom: 1.5rem; left: 1.5rem; z-index: 999;
+  width: 54px; height: 54px; background: #25D366; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.5); transition: all 0.25s;
+}
+.wa:hover { background: #1ebe5d; transform: scale(1.08); box-shadow: 0 6px 25px rgba(37,211,102,0.6); }

@@ -1,0 +1,29 @@
+.section { padding: 5rem 5%; background: var(--white); }
+.wrap { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 1fr; gap: 5rem; align-items: center; }
+.formCard { background: var(--white); border: 1.5px solid var(--border); border-radius: 20px; padding: 2.5rem; box-shadow: 0 4px 30px rgba(0,0,0,0.06); }
+.formCard h3 { font-size: 1.2rem; font-weight: 800; color: var(--text); margin-bottom: 1.8rem; text-align: center; }
+.field { margin-bottom: 1.2rem; }
+.field label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--text-muted); margin-bottom: 0.4rem; text-align: right; }
+.inputWrap { position: relative; }
+.inputWrap input, .inputWrap textarea {
+  width: 100%; padding: 0.8rem 1rem 0.8rem 2.5rem;
+  background: var(--bg); border: 1.5px solid var(--border); border-radius: 10px;
+  color: var(--text); font-family: 'Cairo', sans-serif; font-size: 0.88rem;
+  outline: none; transition: border-color 0.2s; direction: rtl;
+}
+.inputWrap input:focus, .inputWrap textarea:focus { border-color: var(--blue); background: var(--white); }
+.inputWrap textarea { resize: vertical; }
+.inputIcon { position: absolute; left: 0.9rem; top: 50%; transform: translateY(-50%); pointer-events: none; }
+.textareaIcon { top: 0.9rem; transform: none; }
+.waBtn {
+  width: 100%; padding: 0.9rem; background: var(--blue); color: #fff;
+  border: none; border-radius: 10px; font-family: 'Cairo', sans-serif;
+  font-size: 0.95rem; font-weight: 700; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 0.6rem;
+  transition: all 0.25s; margin-top: 0.5rem;
+}
+.waBtn:hover { background: var(--blue-dark); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,99,235,0.3); }
+.info h2 { font-size: clamp(1.6rem,3vw,2.4rem); font-weight: 900; color: var(--text); margin-bottom: 1.2rem; line-height: 1.35; }
+.blue { color: var(--blue); }
+.info p { color: var(--text-muted); line-height: 2; font-size: 0.93rem; }
+@media (max-width: 768px) { .wrap { grid-template-columns: 1fr; } .info { order: -1; } }

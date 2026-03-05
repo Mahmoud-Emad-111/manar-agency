@@ -1,0 +1,19 @@
+.section { padding: 5rem 5%; background: #0f172a; }
+.wrap { max-width: 1200px; margin: 0 auto; }
+.hdr { text-align: right; margin-bottom: 3rem; }
+.hdr h2 { font-size: clamp(1.8rem,3vw,2.8rem); font-weight: 900; color: #fff; margin-bottom: 0.8rem; line-height: 1.3; }
+.blue { color: var(--blue); }
+.hdr p { color: #94a3b8; font-size: 0.95rem; }
+.grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; }
+.card {
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 18px; padding: 2rem; transition: all 0.25s;
+}
+.card:hover { background: rgba(255,255,255,0.08); transform: translateY(-4px); }
+.metric { font-size: 2.8rem; font-weight: 900; color: var(--blue); line-height: 1; margin-bottom: 0.3rem; }
+.sub { font-size: 0.78rem; color: #64748b; margin-bottom: 1rem; }
+.card h3 { font-size: 1rem; font-weight: 800; color: #fff; margin-bottom: 1.2rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.card ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.7rem; }
+.card ul li { font-size: 0.87rem; color: #94a3b8; display: flex; align-items: center; gap: 0.5rem; }
+.checkIcon { color: var(--blue); flex-shrink: 0; display: flex; }
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; } .hdr { text-align: center; } }

@@ -1,0 +1,110 @@
+.hero {
+  min-height: 100vh;
+  padding: 8rem 5% 3rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 3rem;
+  align-items: center;
+  max-width: 1300px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* RIGHT - text */
+.right { grid-column: 2; grid-row: 1; }
+
+.badge {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  padding: 0.4rem 1rem;
+  background: var(--blue-light); color: var(--blue-text);
+  border-radius: 50px; font-size: 0.82rem; font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 900; color: var(--text); line-height: 1.3; margin-bottom: 1.2rem;
+}
+.blue { color: var(--blue); }
+
+.sub { font-size: 0.98rem; color: var(--text-muted); line-height: 2; margin-bottom: 2rem; max-width: 520px; }
+
+.btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btnPrimary {
+  padding: 0.85rem 1.8rem; background: var(--blue); color: #fff;
+  border-radius: 12px; font-weight: 700; font-size: 0.95rem; transition: all 0.25s;
+  box-shadow: 0 4px 14px rgba(37,99,235,0.35);
+}
+.btnPrimary:hover { background: var(--blue-dark); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,99,235,0.4); }
+
+.btnSecondary {
+  padding: 0.85rem 1.8rem; border: 1.5px solid var(--border); color: var(--text);
+  border-radius: 12px; font-weight: 600; font-size: 0.95rem; transition: all 0.25s;
+  background: var(--white);
+}
+.btnSecondary:hover { border-color: var(--blue); color: var(--blue); }
+
+/* LEFT - mockup */
+.left { grid-column: 1; grid-row: 1; }
+
+.mockup { position: relative; padding: 2rem 1rem 3rem; }
+
+.chartCard {
+  background: var(--white); border-radius: 20px; padding: 1.5rem;
+  box-shadow: 0 8px 40px rgba(37,99,235,0.12);
+  border: 1px solid var(--border);
+}
+.chartHeader { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem; }
+.chartDot { width: 10px; height: 10px; background: var(--green); border-radius: 50%; }
+.chartLabel { font-size: 0.8rem; color: var(--text-muted); flex: 1; font-weight: 600; }
+.chartVal { font-size: 1.1rem; font-weight: 900; color: var(--blue); }
+
+.bars { display: flex; align-items: flex-end; gap: 8px; height: 80px; margin-bottom: 0.8rem; }
+.bar { flex: 1; background: var(--blue); border-radius: 6px 6px 0 0; transition: 0.3s; }
+
+.trendLine { width: 100%; }
+.trendLine svg { width: 100%; height: 40px; }
+
+/* floating badges */
+.cpaBadge, .leadsBadge {
+  position: absolute;
+  display: flex; align-items: center; gap: 0.6rem;
+  background: var(--white); border-radius: 14px; padding: 0.7rem 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1); border: 1px solid var(--border);
+}
+.cpaBadge { top: 1rem; left: 50%; transform: translateX(-50%); white-space: nowrap; }
+.leadsBadge { bottom: 1.5rem; right: 0; }
+
+.cpaIcon, .leadsIcon {
+  width: 32px; height: 32px; border-radius: 8px; display: flex;
+  align-items: center; justify-content: center;
+}
+.cpaIcon { background: #EEF2FF; }
+.leadsIcon { background: #FFF7ED; }
+.cpaLabel, .leadsLabel { font-size: 0.7rem; color: var(--text-muted); }
+.cpaVal { font-size: 0.9rem; font-weight: 900; color: var(--blue); }
+.leadsVal { font-size: 0.9rem; font-weight: 900; color: #f97316; }
+
+.roasBadge {
+  position: absolute; top: 40%; right: -10px;
+  background: #1e293b; color: #fff; padding: 0.35rem 0.7rem;
+  border-radius: 8px; font-size: 0.82rem; font-weight: 900;
+}
+
+/* platforms row */
+.platforms {
+  grid-column: 1 / -1; grid-row: 2;
+  text-align: center; border-top: 1px solid var(--border); padding-top: 2rem;
+}
+.platLabel { font-size: 0.78rem; color: #94a3b8; margin-bottom: 1rem; letter-spacing: 1px; }
+.platList { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; }
+.platTag { font-size: 1rem; font-weight: 700; color: #94a3b8; transition: color 0.2s; cursor: default; }
+.platTag:hover { color: var(--blue); }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; padding-top: 6rem; }
+  .right { grid-column: 1; grid-row: 1; }
+  .left { grid-column: 1; grid-row: 2; display: none; }
+  .platforms { grid-row: 3; }
+}

@@ -1,0 +1,20 @@
+.section { padding: 5rem 5%; background: var(--bg); }
+.wrap { max-width: 900px; margin: 0 auto; }
+.hdr { text-align: center; margin-bottom: 3rem; }
+.hdr h2 { font-size: clamp(1.8rem,3vw,2.6rem); font-weight: 900; color: var(--text); margin-bottom: 0.8rem; }
+.blue { color: var(--blue); }
+.hdr p { color: var(--text-muted); max-width: 580px; margin: 0 auto; line-height: 2; font-size: 0.92rem; }
+.tableWrap { background: var(--white); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+table { width: 100%; border-collapse: collapse; }
+thead { background: var(--bg); }
+th { padding: 1.1rem 1.5rem; font-weight: 700; font-size: 0.9rem; border-bottom: 1px solid var(--border); }
+.featureTh { text-align: right; color: var(--text-muted); }
+.meTh { color: var(--blue); text-align: center; }
+.agTh { color: var(--text-muted); text-align: center; }
+td { padding: 1rem 1.5rem; border-bottom: 1px solid #f1f5f9; }
+tr:last-child td { border-bottom: none; }
+.featureTd { font-size: 0.9rem; color: var(--text); font-weight: 600; }
+.center { text-align: center; }
+.check svg, .cross svg { width: 22px; height: 22px; }
+.check svg { color: var(--green); }
+.cross svg { color: #cbd5e1; }
