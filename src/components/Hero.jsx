@@ -16,7 +16,7 @@ export default function Hero() {
           نحوّل البيانات إلى قرارات. والإعلانات إلى مبيعات. والبراند إلى كيان قوي في السوق.
         </p>
         <div className={s.btns}>
-          <a href="#contact" className={s.btnPrimary}>🔘 Book a Strategy Call</a>
+          <a href="https://wa.me/201155619709?text=مرحبا" className={s.btnPrimary} target="_blank" rel="noopener noreferrer">احجز استشاره</a>
           <a href="#case-studies" className={s.btnSecondary}>شاهد حالات النجاح</a>
         </div>
       </div>

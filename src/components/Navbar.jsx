@@ -23,9 +23,9 @@ export default function Navbar() {
         ))}
       </ul>
 
-      <a href="#contact" className={s.cta}>
+      <a href="https://wa.me/201155619709?text=مرحبا" className={s.cta} target="_blank" rel="noopener noreferrer">
         {/* <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg> */}
-         احجز مكالمة 
+         احجز استشاره 
       </a>
 
       <button className={s.hamburger} onClick={() => setMenuOpen(!menuOpen)}>
